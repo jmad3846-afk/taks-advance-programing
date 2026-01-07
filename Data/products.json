@@ -1,0 +1,23 @@
+[
+  {
+    "ID": 1,
+    "Name": "MacBook Pro",
+    "Price": 2500.00,
+    "Quantity": 10,
+    "CategoryID": 2
+  },
+  {
+    "ID": 2,
+    "Name": "Wireless Mouse",
+    "Price": 25.50,
+    "Quantity": 50,
+    "CategoryID": 3
+  },
+  {
+    "ID": 3,
+    "Name": "iPhone 15",
+    "Price": 999.00,
+    "Quantity": 5,
+    "CategoryID": 1
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\bin",
+    "\\bin\\Debug",
+    "\\bin\\Debug\\net8.0-windows",
+    "\\bin\\Debug\\net8.0-windows\\Data",
+    "\\Data",
+    "\\Exceptions",
+    "\\Forms",
+    "\\Models",
+    "\\Services"
+  ],
+  "SelectedNode": "\\Program.cs",
+  "PreviewInSolutionExplorer": false
+}

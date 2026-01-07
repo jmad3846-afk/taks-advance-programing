@@ -1,0 +1,32 @@
+[
+  {
+    "OrderID": 1,
+    "Products": [
+      {
+        "ID": 1,
+        "Name": "MacBook Pro",
+        "Price": 2500.00,
+        "Quantity": 1,
+        "CategoryID": 2
+      }
+    ],
+    "OrderDate": "2023-12-01T14:30:00",
+    "TotalAmount": 2500.00,
+    "CustomerName": "Ahmad Ali"
+  },
+  {
+    "OrderID": 2,
+    "Products": [
+      {
+        "ID": 2,
+        "Name": "Wireless Mouse",
+        "Price": 25.50,
+        "Quantity": 2,
+        "CategoryID": 3
+      }
+    ],
+    "OrderDate": "2023-12-05T10:15:00",
+    "TotalAmount": 51.00,
+    "CustomerName": "Sara Smith"
+  }
+]

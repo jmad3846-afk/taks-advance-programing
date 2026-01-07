@@ -1,0 +1,9 @@
+[
+  {
+    "ID": 1,
+    "Username": "admin",
+    "Password": "123",
+    "Email": "admin@warehouse.com",
+    "Role": 0
+  }
+]
